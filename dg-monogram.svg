@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1080 -1080 2160 2160" width="1200" height="1200" role="img" aria-label="DG monogram">
+<defs><linearGradient id="b" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#25282c"/><stop offset="1" stop-color="#0d0f11"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2=".35" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bcc3cb"/></linearGradient></defs>
+<circle r="1066" fill="url(#b)" stroke="#dfe3e8" stroke-width="24"/>
+<path transform="translate(-597.5 -480)" fill="url(#s)" fill-rule="evenodd" d="M0 0H220A480 480 0 0 1 597.5 183.5A480 480 0 0 1 975 0H1195V205H975A275 275 0 0 0 975 755H990V582.5H831V377.5H1195V960H975A480 480 0 0 1 597.5 776.5A480 480 0 0 1 220 960H0ZM205 205V755H220A275 275 0 0 0 220 205Z"/>
+</svg>
